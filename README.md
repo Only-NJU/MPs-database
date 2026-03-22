@@ -27,7 +27,3 @@
 步骤与提交前检查清单：**[`GITHUB.md`](GITHUB.md)**
 
 **切勿提交：** `.env`、`*.db`（本地 SQLite）、`results.csv` 等生成物——详见 `.gitignore` 与 `GITHUB.md`。
-
-## 本地其他工程（不入库）
-
-`MPs_distribution/`、`diffMPs/`、`open-notebook/`、`latency_bench*` 等若仍在你磁盘上，**不会被 Git 跟踪**（见 `.gitignore`），仅供本机使用。

@@ -1,0 +1,64 @@
+# =============================================================================
+# 本仓库仅跟踪「微塑料在线平台」：app/ + 根目录少量元文件
+# 其他目录/脚本见下方忽略规则；勿将 .env、本地数据库提交入库
+# =============================================================================
+
+# ---------- 非本平台：整目录排除 ----------
+/MPs_distribution/
+/diffMPs/
+/open-notebook/
+
+# ---------- 非本平台：根目录脚本与配置 ----------
+/latency_bench.py
+/latency_bench.yaml
+/latency_bench_qwen3max_only.yaml
+/README_latency_bench.md
+
+# ---------- 根目录数据/导出/杂项（勿提交）----------
+/*.xlsx
+/SMILES.txt
+/使用说明.md
+/运行说明.txt
+
+# ---------- 环境变量（含密钥）----------
+.env
+.env.local
+.env.*.local
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ---------- 本地数据库（可能含真实数据）----------
+microplastics.db
+*.db-journal
+geo_results.db
+geo_results_*.db
+geo_results_part_*.db
+geo_results_*_part_*.db
+
+# ---------- 基准测试输出 ----------
+results.csv
+_tmp_results.csv
+latency_*.csv
+
+# ---------- Node / 前端构建 ----------
+node_modules/
+app/frontend/node_modules/
+app/frontend/dist/
+.npm/
+
+# ---------- IDE / 系统 ----------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

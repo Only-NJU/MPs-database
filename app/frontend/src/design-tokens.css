@@ -1,0 +1,19 @@
+/* 与 Pencil / MCP 设计对齐：修改此处变量即可全局换肤 */
+:root {
+  --color-bg: #0c1017;
+  --color-surface: #141c28;
+  --color-surface-elevated: #1a2436;
+  --color-border: #2a3548;
+  --color-text: #e8eef7;
+  --color-muted: #8b9cb3;
+  --color-accent: #3d8bfd;
+  --color-accent-dim: rgba(61, 139, 253, 0.15);
+  --color-success: #34c759;
+  --color-danger: #ff6b6b;
+  --color-warning: #f0c14b;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --space: 8px;
+  --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.35);
+}
